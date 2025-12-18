@@ -1,0 +1,20 @@
+[project]
+name = "cc-analytics"
+version = "0.1.0"
+description = "Analyze Claude Code transcripts for usage insights"
+readme = "README.md"
+authors = [
+    { name = "Big Boss", email = "bigboss@metalrodeo.xyz" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.15.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+cc-analytics = "cc_analytics.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.8.19,<0.9.0"]
+build-backend = "uv_build"
